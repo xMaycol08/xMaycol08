@@ -68,7 +68,7 @@ Estudio **Ingeniería de Software en la ESPE** (Ecuador). Casi todo lo que hago 
 |:-:|---|---|
 | 🤖 | **[MongoDB AI Agent](https://github.com/xMaycol08/mongodb-ai-agent)**<br/><sub>personal · [v1.0.0](https://github.com/xMaycol08/mongodb-ai-agent/releases/tag/v1.0.0)</sub> | Asistente que responde sobre MongoDB citando su documentación oficial. RAG con LangGraph y Atlas Vector Search, modelos Qwen3 locales con Ollama, FastAPI, React y memoria persistente. 110 pruebas superadas en la validación de la v1.0.0. |
 | 🧪 | **[Gimnasio](https://github.com/xMaycol08/Gimnasio_PruebasSoftware)**<br/><sub>equipo de 4</sub> | Sistema de membresías con Node.js, PostgreSQL y Angular. Me encargué del módulo de pagos, la configuración de calidad y las pruebas E2E. El proyecto suma 1.094 pruebas superadas en CI (16 dic 2026) con Jest, Vitest y Playwright, más JMeter, OWASP ZAP y SonarQube. |
-| 🐜 | **[Colonia de Hormigas](https://github.com/xMaycol08/Colonia-de-Hormigas)**<br/><sub>equipo de 3</sub> | Rutas de evacuación de dos bloques del campus: grafo, dos variantes de ACO y comparación con Dijkstra, con una app en Streamlit. Tuve una participación principal en la implementación. |
+| 🐜 | **[Colonia de Hormigas](https://github.com/xMaycol08/Colonia-de-Hormigas)**<br/><sub>equipo de 3</sub> | Caso de estudio: rutas de evacuación de los bloques G y H de la ESPE (campus matriz, Sangolquí). Grafo de 75 nodos y 79 aristas, dos variantes de ACO y comparación con Dijkstra, con una app en Streamlit. Es una simulación académica. Tuve una participación principal en la implementación. |
 
 | | Otras áreas | Qué hice |
 |:-:|---|---|
@@ -85,7 +85,7 @@ Estudio **Ingeniería de Software en la ESPE** (Ecuador). Casi todo lo que hago 
 
 | Credencial | Emisor | Fecha |
 |---|---|---|
-| **[Building AI Agents with MongoDB](https://www.credly.com/badges/75d84e79-a5b3-4b9c-b9e1-a7af1d239721)**<br/><sub>insignia de finalización</sub> | MongoDB | 28 dic 2026 |
+| **[Building AI Agents with MongoDB](https://www.credly.com/badges/75d84e79-a5b3-4b9c-b9e1-a7af1d239721)**<br/><sub>insignia de finalización</sub> | MongoDB | Dic 2026 |
 | **Claude Academy: Introduction to Model Context Protocol**<br/><sub>curso completado</sub> | Anthropic | Dic 2026 |
 | **Claude Academy: Building effective human-agent teams (beta)**<br/><sub>curso completado</sub> | Anthropic | Dic 2026 |
 | **Introduction to Generative AI**<br/><sub>curso introductorio</sub> | Google Cloud | Dic 2026 |
