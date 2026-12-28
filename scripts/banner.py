@@ -55,12 +55,12 @@ dots=''.join(f'<path class="g" style="animation-delay:{0.25+gi*0.07:.2f}s" d="{d
 rows_info=[("Subject","Maycol Celi"),("Role","Software Engineering Student"),("Origin","Ecuador"),
 ("Education","ESPE · Ingeniería de Software"),("Status","Building + Testing + Learning"),
 ("ToolChain","VS Code · Claude Code · Git"),("Core.Lang","Java · C++ · Python · JS/TS"),
-("Core.Mobile","Android (Java/XML) · Flutter"),("Core.Backend","Node.js · Express"),
+("Core.Mobile","Android (Java/XML) · Flutter"),("Core.AI","RAG · LangGraph · Ollama"),("Core.Backend","Node.js · Express · FastAPI"),
 ("Core.Database","PostgreSQL · SQL Server · Supabase"),("Core.QA","Jest · Playwright · SonarQube · ZAP"),
 ("Core.Data","Pentaho · Power BI · DWH"),("Grid.GitHub","xMaycol08"),("Grid.Web","xmaycol08.github.io")]
-X0,X1=470,1160; y0=162; cw=7.8; info=''
+X0,X1=470,1160; y0=160; cw=7.8; info=''
 for i,(k,v) in enumerate(rows_info):
-    y=y0+i*24; dl=0.4+i*0.09
+    y=y0+i*23; dl=0.4+i*0.09
     x_a=X0+16+len(k)*cw+10; x_b=X1-16-len(v)*cw-10
     info+=f'''<g class="row" style="animation-delay:{dl:.2f}s"><text x="{X0+16}" y="{y}" class="k">{k}</text><line x1="{x_a:.0f}" y1="{y-4}" x2="{x_b:.0f}" y2="{y-4}" class="dot"/><text x="{X1-16}" y="{y}" class="v" text-anchor="end">{v}</text></g>'''
 svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="profile.sh --live — Maycol Celi, Software Engineering student at ESPE">
