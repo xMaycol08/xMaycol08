@@ -86,9 +86,9 @@ Estudio **Ingeniería de Software en la ESPE** (Ecuador). Casi todo lo que hago 
 | Credencial | Emisor | Fecha |
 |---|---|---|
 | **[Building AI Agents with MongoDB](https://www.credly.com/badges/75d84e79-a5b3-4b9c-b9e1-a7af1d239721)**<br/><sub>insignia de finalización</sub> | MongoDB | Dic 2026 |
-| **Claude Academy: Introduction to Model Context Protocol**<br/><sub>curso completado</sub> | Anthropic | Dic 2026 |
-| **Claude Academy: Building effective human-agent teams (beta)**<br/><sub>curso completado</sub> | Anthropic | Dic 2026 |
-| **Introduction to Generative AI**<br/><sub>curso introductorio</sub> | Google Cloud | Dic 2026 |
+| **[Claude Academy: Introduction to Model Context Protocol](https://academy.claude.com/verify/4a785b26afed6f91bfeafdaf0ebe0a12)**<br/><sub>curso completado</sub> | Anthropic | Dic 2026 |
+| **[Claude Academy: Building effective human-agent teams (beta)](https://academy.claude.com/verify/93b90e0d0ec3eaa8e67dd264346e6f15)**<br/><sub>curso completado</sub> | Anthropic | Dic 2026 |
+| **[Introduction to Generative AI](https://www.skills.google/public_profiles/ba8ab681-1271-46fc-9d6b-9bec79e0ac0c/badges/30585285)**<br/><sub>curso introductorio</sub> | Google Cloud | Dic 2026 |
 
 ---
 
